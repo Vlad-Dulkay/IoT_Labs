@@ -96,18 +96,23 @@ int mode = lib_adc_get_light_mode(adc_raw);
 
 ## Results
 Board:
+
 ![board](images/board.png)
 
 App:
+
 ![app](images/app.png)
 
 Bright:
+
 ![bri-25](images/bri-25.png)
 
 Dark:
+
 ![bri-100](images/bri-100.png)
 
 Logs:
+
 ```
 I (995) network_prov_mgr: Provisioning started with service name : PROV_0c0f96 
 I (1005) app_wifi: Provisioning started
